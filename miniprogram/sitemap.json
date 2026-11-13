@@ -1,0 +1,1 @@
+{ "desc": "本地聚会游戏", "rules": [{ "action": "allow", "page": "*" }] }

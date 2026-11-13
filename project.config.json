@@ -1,0 +1,9 @@
+{
+  "description": "男人帮，多人聚会游戏盒子",
+  "miniprogramRoot": "miniprogram/",
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "男人帮",
+  "setting": { "es6": true, "postcss": true, "minified": true, "urlCheck": true },
+  "packOptions": { "ignore": [] }
+}
